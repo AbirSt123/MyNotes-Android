@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Chemin pour les photos prises avec la caméra -->
+    <external-files-path
+        name="camera_images"
+        path="Pictures/" />
+
+    <!-- Chemin pour le stockage interne -->
+    <files-path
+        name="internal_files"
+        path="." />
+
+    <!-- Chemin pour le cache -->
+    <cache-path
+        name="cache_files"
+        path="." />
+
+    <!-- Chemin pour le stockage externe (anciennes versions) -->
+    <external-path
+        name="external_storage"
+        path="." />
+
+    <!-- Chemin racine du stockage externe -->
+    <external-path
+        name="external_root"
+        path="." />
+</paths>

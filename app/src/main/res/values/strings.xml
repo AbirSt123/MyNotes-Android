@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyNotes</string>
+
+    <!-- Liste des notes -->
+    <string name="title_notes_list">Mes Notes</string>
+    <string name="subtitle_notes_list">Gérez vos notes personnelles</string>
+    <string name="btn_add_note">+ Ajouter</string>
+    <string name="btn_gallery">📷 Galerie</string>
+
+    <!-- Ajouter une note -->
+    <string name="title_add_note">Nouvelle Note</string>
+    <string name="subtitle_add_note">Remplissez les informations ci-dessous</string>
+    <string name="hint_nom">Ex: Réunion importante</string>
+    <string name="hint_description">Détails de votre note...</string>
+    <string name="hint_date">JJ/MM/AAAA</string>
+    <string name="label_nom">Nom de la note</string>
+    <string name="label_description">Description</string>
+    <string name="label_date">Date</string>
+    <string name="label_priorite">Priorité</string>
+    <string name="label_photo">Photo (optionnel)</string>
+    <string name="btn_camera">📷 Prendre une photo</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_cancel">Annuler</string>
+
+    <!-- Détails -->
+    <string name="title_details">Détails de la Note</string>
+    <string name="btn_back">← Retour</string>
+
+    <!-- Galerie -->
+    <string name="title_gallery">Galerie Photos</string>
+    <string name="subtitle_gallery">Toutes vos photos de notes</string>
+    <string name="no_photos">Aucune photo disponible\n\n📷\n\nAjoutez des photos à vos notes !</string>
+
+    <!-- Messages -->
+    <string name="msg_note_saved">Note enregistrée avec succès</string>
+    <string name="msg_enter_name">Veuillez entrer un nom</string>
+    <string name="msg_enter_description">Veuillez entrer une description</string>
+    <string name="msg_camera_unavailable">Caméra non disponible</string>
+
+    <!-- Statistiques -->
+    <string name="stat_total">Total: %d</string>
+    <string name="stat_high">Haute: %d</string>
+    <string name="stat_medium">Moyenne: %d</string>
+    <string name="stat_low">Basse: %d</string>
+</resources>

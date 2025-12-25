@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- En-tête -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#2C3E50"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Galerie Photos"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Toutes vos photos de notes"
+            android:textColor="#BDC3C7"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+
+    <!-- GridView pour les photos -->
+    <GridView
+        android:id="@+id/gridViewPhotos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:numColumns="2"
+        android:horizontalSpacing="8dp"
+        android:verticalSpacing="8dp"
+        android:padding="16dp"
+        android:stretchMode="columnWidth" />
+
+    <!-- Message si aucune photo -->
+    <TextView
+        android:id="@+id/tvNoPhotos"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_gravity="center"
+        android:text="Aucune photo disponible\n\n📷\n\nAjoutez des photos à vos notes !"
+        android:textColor="#7F8C8D"
+        android:textSize="16sp"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:visibility="gone" />
+
+    <!-- Bouton Retour -->
+    <Button
+        android:id="@+id/btnRetourGallery"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="← Retour"
+        android:textColor="#FFFFFF"
+        android:background="#2C3E50"
+        android:layout_margin="16dp" />
+
+</LinearLayout>

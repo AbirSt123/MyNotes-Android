@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales -->
+    <color name="primary">#2C3E50</color>
+    <color name="primary_dark">#1A252F</color>
+    <color name="accent">#34495E</color>
+
+    <!-- Couleurs de priorité -->
+    <color name="priority_high">#E53935</color>
+    <color name="priority_medium">#FB8C00</color>
+    <color name="priority_low">#43A047</color>
+
+    <!-- Couleurs de fond -->
+    <color name="background">#F5F5F5</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Couleurs de texte -->
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+    <color name="text_light">#BDC3C7</color>
+
+    <!-- Autres couleurs -->
+    <color name="divider">#E0E0E0</color>
+    <color name="gray">#95A5A6</color>
+</resources>
